@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Works</title>
+<meta name="description" content="Sample works by Digital Avenue PH: digital invitations, websites and layouts.">
+<link rel="icon" href="assets/7eb93abb1194d9529c94ae337f9fd05d.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Poppins:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;font-family:'Poppins',system-ui,sans-serif;color:#2a2a2a;background:#f4f1f7}
+a{text-decoration:none}
+.link:hover{color:#ffffff}
+.link:focus-visible{outline:2px dashed #facc15;outline-offset:4px}
+.tab{cursor:pointer;font-family:'Poppins',system-ui,sans-serif}
+/* From Uiverse.io by Pradeepsaranbishnoi - https://uiverse.io/Pradeepsaranbishnoi/tall-fish-38
+   MIT License, Copyright (c) Pradeepsaranbishnoi (Pradeep Saran)
+   Class names scoped with the da- prefix. */
+.da-hand {
+  --skin-color: #E4C560;
+  --tap-speed: 0.6s;
+  --tap-stagger: 0.1s;
+  position: relative;
+  width: 80px;
+  height: 60px;
+  margin-left: 80px;
+}
+.da-hand:before {
+  content: '';
+  display: block;
+  width: 180%;
+  height: 75%;
+  position: absolute;
+  top: 70%;
+  right: 20%;
+  background-color: black;
+  border-radius: 40px 10px;
+  filter: blur(10px);
+  opacity: 0.3;
+}
+.da-palm {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: var(--skin-color);
+  border-radius: 10px 40px;
+}
+.da-thumb {
+  position: absolute;
+  width: 120%;
+  height: 38px;
+  background-color: var(--skin-color);
+  bottom: -18%;
+  right: 1%;
+  transform-origin: calc(100% - 20px) 20px;
+  transform: rotate(-20deg);
+  border-radius: 30px 20px 20px 10px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+  border-left: 2px solid rgba(0, 0, 0, 0.1);
+}
+.da-thumb:after {
+  width: 20%;
+  height: 60%;
+  content: '';
+  background-color: rgba(255, 255, 255, 0.3);
+  position: absolute;
+  bottom: -8%;
+  left: 5px;
+  border-radius: 60% 10% 10% 30%;
+  border-right: 2px solid rgba(0, 0, 0, 0.05);
+}
+.da-finger {
+  position: absolute;
+  width: 80%;
+  height: 35px;
+  background-color: var(--skin-color);
+  bottom: 32%;
+  right: 64%;
+  transform-origin: 100% 20px;
+  animation-duration: calc(var(--tap-speed) * 2);
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  transform: rotate(10deg);
+}
+.da-finger:before {
+  content: '';
+  position: absolute;
+  width: 140%;
+  height: 30px;
+  background-color: var(--skin-color);
+  bottom: 8%;
+  right: 65%;
+  transform-origin: calc(100% - 20px) 20px;
+  transform: rotate(-60deg);
+  border-radius: 20px;
+}
+.da-finger:nth-child(1) { animation-delay: 0; filter: brightness(70%); animation-name: da-tap-upper-1; }
+.da-finger:nth-child(2) { animation-delay: var(--tap-stagger); filter: brightness(80%); animation-name: da-tap-upper-2; }
+.da-finger:nth-child(3) { animation-delay: calc(var(--tap-stagger) * 2); filter: brightness(90%); animation-name: da-tap-upper-3; }
+.da-finger:nth-child(4) { animation-delay: calc(var(--tap-stagger) * 3); filter: brightness(100%); animation-name: da-tap-upper-4; }
+@keyframes da-tap-upper-1 { 0%, 50%, 100% { transform: rotate(10deg) scale(0.4); } 40% { transform: rotate(50deg) scale(0.4); } }
+@keyframes da-tap-upper-2 { 0%, 50%, 100% { transform: rotate(10deg) scale(0.6); } 40% { transform: rotate(50deg) scale(0.6); } }
+@keyframes da-tap-upper-3 { 0%, 50%, 100% { transform: rotate(10deg) scale(0.8); } 40% { transform: rotate(50deg) scale(0.8); } }
+@keyframes da-tap-upper-4 { 0%, 50%, 100% { transform: rotate(10deg) scale(1); } 40% { transform: rotate(50deg) scale(1); } }
+.da-loading{position:fixed;top:0;right:0;bottom:0;left:0;z-index:100;background:var(--loader);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px}
+.da-loading-label{font-family:'Poppins',system-ui,sans-serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink)}
+.da-float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;flex-direction:column;gap:12px;align-items:center}
+.da-fab{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:0;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+/* Mascot cursor */
+html,body,body *,body *::before,body *::after{cursor:url(assets/484c52a8cb8b62e8d784aa6cdb1550ca.png) 8 6,auto !important}
+/* Theme tokens: light is the default look, dark is toggled by the sun and moon switch */
+.da-root{--bg:#f4f1f7;--surface:#ffffff;--lav:#d9cbe3;--ink:#2d4a3e;--text:#4a4a4f;--strong:#2a2a2a;--accent:#17795b;--dark:#2a2a2a;--green:#2d4a3e;--green-card:#365a4a;--footer:#222222;--chip-line:#cfc6d8;--loader:#f4f1f7;color-scheme:light}
+.da-root[data-theme="dark"]{--bg:#17171a;--surface:#222226;--lav:#272131;--ink:#bfe9d6;--text:#c9c6d0;--strong:#f1eff5;--accent:#5fd1a8;--dark:#111113;--green:#2c5242;--green-card:#366050;--footer:#0c0c0e;--chip-line:#3b3b44;--loader:#17171a;color-scheme:dark}
+.da-root,.da-root section,.da-root article,.da-root figure,.da-root header,.da-root footer,.da-root div,.da-root h1,.da-root h2,.da-root h3,.da-root h4,.da-root p,.da-root span,.da-root blockquote,.da-root figcaption,.da-root strong{transition:background-color .6s ease,color .6s ease,border-color .6s ease}
+/* 3D press buttons: effect from Uiverse.io button, each button keeps its own color */
+.btn,.tab,.da-fab{
+  --edge:#292524;--ring:#fafaf9;
+  position:relative;isolation:isolate;
+  transform:translate(-4px,-4px);
+  outline:2px solid transparent;outline-offset:5px;
+  transition:transform 150ms ease,box-shadow 150ms ease;
+  box-shadow:
+  0 0 0 1px var(--edge),
+  0.5px 0.5px 0 1px var(--edge),
+  1px 1px 0 1px var(--edge),
+  1.5px 1.5px 0 1px var(--edge),
+  2px 2px 0 1px var(--edge),
+  2.5px 2.5px 0 1px var(--edge),
+  3px 3px 0 1px var(--edge),
+  0 0 0 3px var(--ring),
+  0.5px 0.5px 0 3px var(--ring),
+  1px 1px 0 3px var(--ring),
+  1.5px 1.5px 0 3px var(--ring),
+  2px 2px 0 3px var(--ring),
+  2.5px 2.5px 0 3px var(--ring),
+  3px 3px 0 3px var(--ring),
+  3.5px 3.5px 0 3px var(--ring),
+  4px 4px 0 3px var(--ring);
+}
+.btn:hover,.tab:hover,.da-fab:hover{transform:translate(0,0);box-shadow:0 0 0 1px var(--edge),0 0 0 3px var(--ring)}
+.btn:active,.tab:active,.da-fab:active{outline-color:#facc15}
+.btn:focus-visible,.tab:focus-visible,.da-fab:focus-visible{outline:2px dashed #facc15;outline-offset:5px}
+.btn::before,.tab::before,.da-fab::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;border-radius:inherit;opacity:.5;z-index:-1;pointer-events:none;background-image:radial-gradient(rgb(255 255 255 / 80%) 20%,transparent 20%),radial-gradient(rgb(255 255 255 / 100%) 20%,transparent 20%);background-position:0 0,4px 4px;background-size:8px 8px;mix-blend-mode:hard-light;animation:da-dots .5s infinite linear}
+.btn-ghost::before{opacity:.14}
+@keyframes da-dots{0%{background-position:0 0,4px 4px}100%{background-position:8px 0,12px 4px}}
+@media (prefers-reduced-motion:reduce){.btn::before,.tab::before,.da-fab::before{animation:none}}
+/* From Uiverse.io by abinandhs_7835 - https://uiverse.io/abinandhs_7835/shy-fox-63
+   MIT License, Copyright (c) abinandhs_7835 (Aion)
+   Class names scoped with the da-ts- prefix. */
+.da-ts-theme-switch {
+  position: relative;
+  display: inline-block;
+  width: 90px;
+  height: 90px;
+  cursor: pointer;
+  border-radius: 50%;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.15));
+  -webkit-tap-highlight-color: transparent;
+}
+.da-ts-theme-switch input { opacity: 0; width: 0; height: 0; position: absolute; }
+.da-ts-switch-bg {
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  border-radius: 50%; overflow: hidden; border: 4px solid #ffffff;
+  box-shadow: inset 0 6px 12px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(180deg, #5ab5e6 0%, #aee0ff 100%);
+  z-index: 1; transition: border-color 0.8s ease;
+}
+.da-ts-switch-bg::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, #0b1325 0%, #1a2845 100%);
+  opacity: 0; transition: opacity 0.8s ease; z-index: -1;
+}
+.da-ts-sky-vault {
+  position: absolute; width: 100%; height: 200%; top: 0; left: 0;
+  transform-origin: 50% 50%;
+  transition: transform 0.9s cubic-bezier(0.5, 0.1, 0.3, 1.2); z-index: 2;
+}
+.da-ts-sun, .da-ts-moon { position: absolute; width: 28px; height: 28px; left: calc(50% - 14px); border-radius: 50%; }
+.da-ts-sun {
+  top: 12px; background: linear-gradient(145deg, #fffcf0, #ffd300);
+  box-shadow: 0 0 15px rgba(255, 211, 0, 0.6), inset -2px -2px 6px rgba(0, 0, 0, 0.1);
+}
+.da-ts-moon {
+  bottom: 12px; background: linear-gradient(145deg, #e2e2e5, #8a8e94);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.4), inset -2px -2px 6px rgba(0, 0, 0, 0.3);
+  transform: rotate(180deg);
+}
+.da-ts-craters { position: absolute; width: 100%; height: 100%; }
+.da-ts-crater {
+  position: absolute; background: #7a7e85; border-radius: 50%;
+  box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.4), inset -1px -1px 2px rgba(255, 255, 255, 0.8);
+}
+.da-ts-crater-1 { width: 8px; height: 8px; top: 6px; left: 6px; }
+.da-ts-crater-2 { width: 5px; height: 5px; top: 16px; left: 5px; }
+.da-ts-crater-3 { width: 6px; height: 6px; top: 15px; left: 16px; }
+.da-ts-sky-clouds { position: absolute; width: 100%; height: 100%; transition: 0.8s ease; opacity: 1; z-index: 1; }
+.da-ts-cloud { position: absolute; background: white; border-radius: 20px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); }
+.da-ts-cloud-1 { width: 32px; height: 12px; top: 32px; left: -8px; }
+.da-ts-cloud-1::before { content: ""; position: absolute; width: 16px; height: 16px; background: white; border-radius: 50%; top: -7px; left: 8px; }
+.da-ts-cloud-2 { width: 26px; height: 10px; top: 50px; right: -6px; }
+.da-ts-cloud-2::before { content: ""; position: absolute; width: 14px; height: 14px; background: white; border-radius: 50%; top: -6px; left: 6px; }
+.da-ts-sky-stars { position: absolute; width: 100%; height: 100%; transition: 0.8s ease; opacity: 0; transform: translateY(-15px); z-index: 1; }
+.da-ts-star { position: absolute; background: white; border-radius: 50%; box-shadow: 0 0 3px white; }
+.da-ts-star-1 { width: 2px; height: 2px; top: 18px; left: 18px; }
+.da-ts-star-2 { width: 3px; height: 3px; top: 28px; left: 60px; }
+.da-ts-star-3 { width: 2px; height: 2px; top: 45px; left: 22px; }
+.da-ts-star-4 { width: 1.5px; height: 1.5px; top: 18px; left: 45px; }
+.da-ts-landscape { position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; z-index: 3; pointer-events: none; }
+.da-ts-mountain {
+  position: absolute; bottom: 12px; width: 0; height: 0;
+  border-left: 24px solid transparent; border-right: 24px solid transparent;
+  transition: border-bottom-color 0.8s ease;
+}
+.da-ts-mountain-1 { left: -8px; border-bottom: 42px solid #4ca382; }
+.da-ts-mountain-2 { right: -8px; border-bottom: 32px solid #65b899; }
+.da-ts-terrain {
+  position: absolute; bottom: -20px; left: -15px; width: 120px; height: 40px;
+  background: #348e6a; border-radius: 50%; transition: background 0.8s ease;
+}
+.da-ts-tree { position: absolute; width: 18px; height: 26px; filter: drop-shadow(1px 2px 1px rgba(0, 0, 0, 0.25)); z-index: 4; }
+.da-ts-tree::before {
+  content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 85%;
+  background: linear-gradient(90deg, #3aa673 0%, #236b47 50%, #15452d 100%);
+  clip-path: polygon(50% 0%, 80% 35%, 60% 35%, 90% 70%, 65% 70%, 100% 100%, 0% 100%, 35% 70%, 10% 70%, 40% 35%, 20% 35%);
+  transition: background 0.8s ease;
+}
+.da-ts-tree::after {
+  content: ""; position: absolute; bottom: 0; left: 40%; width: 20%; height: 15%;
+  background: linear-gradient(90deg, #704629 0%, #4a2d1a 100%);
+  transition: background 0.8s ease; border-radius: 1px;
+}
+.da-ts-tree-1 { left: 14px; bottom: 12px; transform: scale(0.85); }
+.da-ts-tree-2 { right: 18px; bottom: 14px; transform: scale(1.05); }
+.da-ts-tree-3 { left: 32px; bottom: 7px; transform: scale(0.65); z-index: 5; }
+.da-ts-tree-3::before { background: linear-gradient(90deg, #2d8a5c 0%, #1a5436 50%, #0f3621 100%); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg { border-color: #2a3b5c; }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg::before { opacity: 1; }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-sky-vault { transform: rotate(180deg); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-sky-clouds { opacity: 0; transform: translateY(15px); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-sky-stars { opacity: 1; transform: translateY(0); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-mountain-1 { border-bottom-color: #162238; }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-mountain-2 { border-bottom-color: #1e2c45; }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-terrain { background: #0d1526; }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-tree::before { background: linear-gradient(90deg, #1a283b 0%, #101a29 50%, #070c14 100%); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-tree-3::before { background: linear-gradient(90deg, #131e2e 0%, #0b121f 50%, #05080f 100%); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-tree::after { background: linear-gradient(90deg, #111a26 0%, #080d14 100%); }
+.da-ts-slot{position:relative;width:56px;height:56px;flex:0 0 56px}
+.da-ts-slot .da-ts-theme-switch{transform:scale(.62);transform-origin:top left}
+.da-ts-theme-switch input:focus-visible + .da-ts-switch-bg{outline:2px dashed #facc15;outline-offset:3px}
+</style>
+
+</head>
+<body style="margin:0">
+<div id="app"></div>
+<script type="text/x-template" id="tpl">
+
+
+<div class="da-root" data-theme="{{ theme }}" style="width:100%;display:flex;flex-direction:column;background:var(--bg)">
+
+<!-- Loader: From Uiverse.io by Pradeepsaranbishnoi - https://uiverse.io/Pradeepsaranbishnoi/tall-fish-38 (MIT License, Copyright (c) Pradeepsaranbishnoi (Pradeep Saran)) -->
+<sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}">
+<div class="da-loading" role="status" aria-label="Loading the page">
+<div class="da-hand">
+<div class="da-finger"></div>
+<div class="da-finger"></div>
+<div class="da-finger"></div>
+<div class="da-finger"></div>
+<div class="da-palm"></div>
+<div class="da-thumb"></div>
+</div>
+<div class="da-loading-label">Loading</div>
+</div>
+</sc-if>
+
+<!-- IMAGE PREVIEW -->
+<sc-if value="{{ showLightbox }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-modal="true" aria-label="Image preview" onClick="{{ closeLightbox }}" style="position:fixed;top:0;right:0;bottom:0;left:0;z-index:90;background:rgba(20,20,20,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:64px 16px 24px;box-sizing:border-box">
+<button type="button" onClick="{{ closeLightbox }}" aria-label="Close preview" style="position:absolute;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:1px solid #6b6b6b;background:var(--dark);cursor:pointer;display:flex;align-items:center;justify-content:center">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+</button>
+<img src="{{ lightboxSrc }}" alt="{{ lightboxTitle }}" style="display:block;max-width:100%;max-height:calc(100% - 40px);width:auto;height:auto;object-fit:contain;border-radius:12px">
+<div style="font-size:14px;color:#e6e3ea">{{ lightboxTitle }}</div>
+</div>
+</sc-if>
+
+<!-- FLOATING BUTTONS -->
+<div class="da-float">
+<sc-if value="{{ showTop }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="da-fab" aria-label="Back to top" onClick="{{ goTop }}" style="background:#2a2a2a;color:#ffffff">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+</button>
+</sc-if>
+<a class="da-fab" href="https://wa.me/639693543401" aria-label="Chat with us on WhatsApp, 0969 354 3401" style="background:#1f9d55">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.6-1.2A9 9 0 1012 3z"></path><path d="M9.2 8.4c.3-.4.7-.3.9.1l.7 1.4c.1.3 0 .5-.2.7l-.5.6c.6 1.2 1.6 2.1 2.8 2.7l.6-.6c.2-.2.5-.3.7-.1l1.4.7c.4.2.4.6.1.9-.6.8-1.6 1.1-2.6.8-2.3-.7-4.3-2.7-5-5-.2-.7 0-1.6.6-2.2z" fill="#ffffff" stroke="none"></path></svg>
+</a>
+<a class="da-fab" href="https://m.me/digitalavenuephp" aria-label="Message us on Facebook Messenger" style="background:#0a7cff">
+<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C7 3 3.5 6.6 3.5 11c0 2.3 1 4.3 2.6 5.7V21l3-1.6c.9.2 1.8.4 2.9.4 5 0 8.5-3.6 8.5-8S17 3 12 3z" fill="#ffffff"></path><path d="M7.4 13.4l3.2-3.4 2 2 3.3-2.6-3.2 3.5-2-2z" fill="#0a7cff"></path></svg>
+</a>
+</div>
+
+
+<!-- HEADER -->
+<header style="background:var(--dark);color:#f3f1f6;padding:0 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:40px;padding:28px 0 72px">
+<nav style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<a href="index.html" style="display:flex;align-items:center;gap:12px;color:#d8d4de">
+<img src="assets/7eb93abb1194d9529c94ae337f9fd05d.png" alt="Digital Avenue PH logo" style="width:64px;height:64px;object-fit:cover;border-radius:12px">
+<span style="font-size:14px;letter-spacing:.16em;text-transform:uppercase">Digital Avenue PH</span>
+</a>
+<div style="display:flex;flex-wrap:wrap;gap:28px;font-size:14px;align-items:center">
+<a class="link" href="index.html" style="color:#d8d4de">Home</a>
+<a class="link" href="works.html" style="color:#ffffff;border-bottom:2px solid #5fd1a8;padding-bottom:2px">Works</a>
+<a class="link" href="index.html" style="color:#d8d4de">Services &amp; contact</a>
+<!-- Theme switch: From Uiverse.io by abinandhs_7835 - https://uiverse.io/abinandhs_7835/shy-fox-63 (MIT License, Copyright (c) abinandhs_7835 (Aion)) -->
+<div class="da-ts-slot">
+<label class="da-ts-theme-switch" aria-label="Switch between light and dark mode" title="Light or dark mode">
+<input type="checkbox" checked="{{ isDark }}" onChange="{{ toggleTheme }}">
+<div class="da-ts-switch-bg">
+<div class="da-ts-sky-stars">
+<div class="da-ts-star da-ts-star-1"></div>
+<div class="da-ts-star da-ts-star-2"></div>
+<div class="da-ts-star da-ts-star-3"></div>
+<div class="da-ts-star da-ts-star-4"></div>
+</div>
+<div class="da-ts-sky-clouds">
+<div class="da-ts-cloud da-ts-cloud-1"></div>
+<div class="da-ts-cloud da-ts-cloud-2"></div>
+</div>
+<div class="da-ts-sky-vault">
+<div class="da-ts-sun"></div>
+<div class="da-ts-moon">
+<div class="da-ts-craters">
+<div class="da-ts-crater da-ts-crater-1"></div>
+<div class="da-ts-crater da-ts-crater-2"></div>
+<div class="da-ts-crater da-ts-crater-3"></div>
+</div>
+</div>
+</div>
+<div class="da-ts-landscape">
+<div class="da-ts-mountain da-ts-mountain-1"></div>
+<div class="da-ts-mountain da-ts-mountain-2"></div>
+<div class="da-ts-terrain"></div>
+<div class="da-ts-tree da-ts-tree-1"></div>
+<div class="da-ts-tree da-ts-tree-2"></div>
+<div class="da-ts-tree da-ts-tree-3"></div>
+</div>
+</div>
+</label>
+</div>
+</div>
+</nav>
+<div style="display:flex;flex-direction:column;gap:18px;max-width:680px">
+<div style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#5fd1a8">Our works</div>
+<h1 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(36px,5.5vw,64px);line-height:1.08;color:#ffffff;text-wrap:balance">Made for real <span style="font-style:italic;color:#5fd1a8">celebrations</span></h1>
+<p style="margin:0;font-size:17px;line-height:1.7;color:#d8d4de">Browse samples by category. Tap play to watch an invitation the way your guests would see it on their phones.</p>
+</div>
+</div>
+</header>
+
+<!-- CATEGORY NAV -->
+<section style="background:var(--bg);padding:48px 24px 0">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:14px">
+<div style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600">Browse by category</div>
+<div role="tablist" aria-label="Work categories" style="display:flex;flex-wrap:wrap;gap:10px">
+<sc-for list="{{tabs}}" as="t" hint-placeholder-count="7">
+<button class="tab" role="tab" aria-selected="{{ t.selected }}" onClick="{{ t.pick }}" style="min-height:44px;padding:0 20px;border-radius:999px;border:1px solid {{ t.border }};background:{{ t.bg }};color:{{ t.fg }};font-size:14px;font-weight:500">{{ t.label }}</button>
+</sc-for>
+</div>
+</div>
+</section>
+
+<!-- VIDEO PANEL (per category) -->
+<sc-if value="{{ showVideos }}" hint-placeholder-val="{{ true }}">
+<section style="background:var(--bg);padding:48px 24px 96px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px">
+<h2 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(28px,3.8vw,42px);line-height:1.15;color:var(--ink);text-wrap:balance">{{ activeLabel }}</h2>
+<p style="margin:0;font-size:16px;line-height:1.7;color:var(--text)">{{ activeBlurb }}</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px">
+<sc-for list="{{ videos }}" as="v" hint-placeholder-count="6">
+<figure style="margin:0;display:flex;flex-direction:column;gap:12px;min-width:0">
+<div style="background:var(--dark);border-radius:24px;padding:8px;box-shadow:0 18px 40px rgba(45,74,62,.16)">
+<video src="{{ v.src }}" poster="{{ v.poster }}" controls="" playsinline="" preload="none" style="display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:17px;background:var(--dark)"></video>
+</div>
+<figcaption style="display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--text)"><strong style="font-weight:600;color:var(--ink)">{{ v.title }}</strong><span>{{ v.dur }}</span></figcaption>
+</figure>
+</sc-for>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px">
+<a class="btn" href="https://www.facebook.com/digitalavenuephp/reels/" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 28px;background:#2d4a3e;color:#ffffff;border-radius:999px;font-weight:600;font-size:15px">Show more on our Facebook Reels
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+</section>
+</sc-if>
+
+<!-- GALLERY PANEL (image works) -->
+<sc-if value="{{ showGallery }}" hint-placeholder-val="{{ false }}">
+<section style="background:var(--bg);padding:48px 24px 96px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px;max-width:640px">
+<h2 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(28px,3.8vw,42px);line-height:1.15;color:var(--ink);text-wrap:balance">{{ activeLabel }}</h2>
+<p style="margin:0;font-size:16px;line-height:1.7;color:var(--text)">{{ activeBlurb }}</p>
+</div>
+<sc-if value="{{ showProjects }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-direction:column;gap:48px">
+<h3 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:26px;color:var(--ink)">Live websites</h3>
+<sc-for list="{{ projects }}" as="pr" hint-placeholder-count="3">
+<article style="display:flex;flex-wrap:wrap;align-items:center;gap:32px;background:var(--surface);border-radius:24px;padding:28px;box-shadow:0 18px 40px rgba(45,74,62,.12)">
+<sc-if value="{{ pr.hasVideo }}" hint-placeholder-val="{{ true }}">
+<div style="flex:3 1 460px;min-width:0;background:var(--dark);border-radius:16px;overflow:hidden">
+<video src="{{ pr.video }}" poster="{{ pr.poster }}" controls="" muted="" loop="" playsinline="" preload="none" aria-label="{{ pr.name }} website screen recording" style="display:block;width:100%;height:auto;aspect-ratio:1000 / 597"></video>
+</div>
+</sc-if>
+<sc-if value="{{ pr.noVideo }}" hint-placeholder-val="{{ false }}">
+<a href="{{ pr.url }}" aria-label="Open {{ pr.name }} website" style="flex:3 1 460px;min-width:0;display:block;background:var(--dark);border-radius:16px;overflow:hidden">
+<div style="display:flex;align-items:center;gap:8px;padding:12px 16px;background:#1b1b1e">
+<span style="width:10px;height:10px;border-radius:50%;background:#ff5f57"></span><span style="width:10px;height:10px;border-radius:50%;background:#febc2e"></span><span style="width:10px;height:10px;border-radius:50%;background:#28c840"></span>
+<span style="margin-left:12px;flex:1;min-width:0;padding:5px 14px;border-radius:999px;background:#2b2b30;color:#b9b6c0;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">{{ pr.host }}</span>
+</div>
+<div style="aspect-ratio:1000 / 597;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:32px;text-align:center;background:linear-gradient(135deg,{{ pr.accent }},#151518)">
+<div style="font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(26px,3.4vw,44px);line-height:1.15;color:#ffffff;text-wrap:balance">{{ pr.name }}</div>
+<div style="font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#f1eff5">{{ pr.kind }}</div>
+</div>
+</a>
+</sc-if>
+<div style="flex:2 1 280px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<div style="font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:600">{{ pr.kind }}</div>
+<h4 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:30px;line-height:1.2;color:var(--ink)">{{ pr.name }}</h4>
+<p style="margin:0;font-size:16px;line-height:1.7;color:var(--text)">{{ pr.about }}</p>
+<div style="font-size:14px;color:var(--text);overflow-wrap:anywhere">{{ pr.host }}</div>
+<a class="btn" href="{{ pr.url }}" aria-label="Visit {{ pr.name }} website" style="align-self:flex-start;display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 28px;background:#2d4a3e;color:#ffffff;border-radius:999px;font-weight:600;font-size:15px">Visit site
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg></a>
+</div>
+</article>
+</sc-for>
+</div>
+</sc-if>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px;align-items:start">
+<sc-for list="{{ items }}" as="it" hint-placeholder-count="4">
+<div style="display:contents">
+<sc-if value="{{ it.startsGroup }}" hint-placeholder-val="{{ false }}">
+<h3 style="grid-column:1 / -1;margin:16px 0 0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:26px;color:var(--ink)">{{ it.group }}</h3>
+</sc-if>
+<figure style="margin:0;display:flex;flex-direction:column;gap:12px;min-width:0">
+<button type="button" onClick="{{ it.open }}" aria-label="View larger: {{ it.title }}" style="display:block;width:100%;padding:0;border:0;background:var(--surface);border-radius:20px;overflow:hidden;cursor:zoom-in;box-shadow:0 18px 40px rgba(45,74,62,.16)">
+<img src="{{ it.src }}" alt="{{ it.title }}" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:{{ it.ratio }}">
+</button>
+<figcaption style="font-size:14px;color:var(--text)"><strong style="font-weight:600;color:var(--ink)">{{ it.title }}</strong></figcaption>
+</figure>
+</div>
+</sc-for>
+</div>
+<sc-if value="{{ showGalleryMore }}" hint-placeholder-val="{{ false }}">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px">
+<a class="btn" href="https://www.facebook.com/digitalavenuephp/reels/" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 28px;background:#2d4a3e;color:#ffffff;border-radius:999px;font-weight:600;font-size:15px">Show more on our Facebook Reels
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</sc-if>
+</div>
+</section>
+</sc-if>
+
+<!-- EMPTY PANEL FOR CATEGORIES WITHOUT SAMPLES YET -->
+<sc-if value="{{ showEmpty }}" hint-placeholder-val="{{ false }}">
+<section style="background:var(--bg);padding:48px 24px 96px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:40px">
+<h2 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(28px,3.8vw,42px);line-height:1.15;color:var(--ink);text-wrap:balance">{{ activeLabel }}</h2>
+<div style="background:var(--surface);border-radius:24px;padding:56px 32px;display:flex;flex-direction:column;align-items:flex-start;gap:18px;max-width:720px">
+<h3 style="margin:0;font-family:'Lora',Georgia,serif;font-style:italic;font-size:26px;color:var(--ink)">Samples are on the way</h3>
+<p style="margin:0;font-size:16px;line-height:1.7;color:var(--text)">We are still adding work to this category. Message us on Facebook and we will send you samples that fit your event.</p>
+<a class="btn" href="https://www.facebook.com/digitalavenuephp" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:#2d4a3e;color:#ffffff;border-radius:999px;font-weight:600;font-size:15px">Ask for samples</a>
+</div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px">
+<a class="btn" href="https://www.facebook.com/digitalavenuephp/reels/" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 28px;background:#2d4a3e;color:#ffffff;border-radius:999px;font-weight:600;font-size:15px">Show more on our Facebook Reels
+<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+</div>
+</div>
+</section>
+</sc-if>
+
+<!-- CTA -->
+<section style="background:var(--green);padding:80px 24px">
+<div style="max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:24px;align-items:center;text-align:center">
+<h2 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(28px,4.2vw,46px);line-height:1.15;color:#ffffff;text-wrap:balance">Want yours <span style="font-style:italic;color:#9fe3c8">next?</span></h2>
+<p style="margin:0;max-width:520px;font-size:16px;line-height:1.7;color:#d9e6df">Send us your idea and your event details. We will reply with the next steps.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
+<a class="btn" href="https://www.facebook.com/digitalavenuephp" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:#ffffff;color:#2d4a3e;border-radius:999px;font-weight:600;font-size:15px">Message us on Facebook</a>
+<a class="btn btn-ghost" href="mailto:digitalavenueofficialph@gmail.com" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border:1px solid #9fe3c8;color:#ffffff;border-radius:999px;font-weight:500;font-size:15px">Email us</a>
+</div>
+<div style="font-size:14px;color:#c9e6da;overflow-wrap:anywhere">digitalavenueofficialph@gmail.com</div>
+</div>
+</section>
+
+<footer style="background:var(--footer);padding:28px 24px;color:#b5b1bc;font-size:13px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px">
+<span>© 2026 Digital Avenue PH</span>
+<span>Your Ideas. Our Digital Creativity.</span>
+</div>
+</footer>
+
+</div>
+
+</script>
+<script src="engine.js"></script>
+<script>
+
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { active: 'wedding', loading: true, showTop: false, lightbox: null, theme: this.readTheme() };
+}
+readTheme() {
+let t = 'light';
+try { const v = window.localStorage.getItem('da-theme'); if (v === 'dark' || v === 'light') { t = v; } } catch (e) {}
+return t;
+}
+toggleTheme() {
+const next = this.state.theme === 'dark' ? 'light' : 'dark';
+try { window.localStorage.setItem('da-theme', next); } catch (e) {}
+this.setState({ theme: next });
+}
+componentDidMount() {
+this._finished = false;
+const finish = () => { if (!this._finished) { this._finished = true; this.setState({ loading: false }); } };
+if (document.readyState === 'complete') { setTimeout(finish, 700); } else { window.addEventListener('load', () => setTimeout(finish, 500)); }
+setTimeout(finish, 9000);
+this._onScroll = (e) => {
+const t = e && e.target;
+const y = (t && t.scrollTop) || window.scrollY || (document.documentElement && document.documentElement.scrollTop) || 0;
+const show = y > 400;
+if (show !== this.state.showTop) { this.setState({ showTop: show }); }
+};
+window.addEventListener('scroll', this._onScroll, true);
+}
+componentWillUnmount() {
+if (this._onScroll) { window.removeEventListener('scroll', this._onScroll, true); }
+}
+goTop() {
+try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); }
+}
+renderVals() {
+const cats = [
+{ id: 'birthday', label: 'Birthday Digital Invitations', blurb: 'Themed video invitations for kids and adults, with the party details, gift ideas and location guide in one clip.' },
+{ id: 'debut', label: 'Debut Digital Invitations', blurb: 'Elegant 18th birthday invitations with the program, the court and the venue.' },
+{ id: 'wedding', label: 'Wedding Digital Invitations', blurb: 'Video invitations made for couples, with the story, the schedule and the venue in one clip guests can open on any phone.' },
+{ id: 'christening', label: 'Christening Digital Invitations', blurb: 'Baptism invitations with the ceremony details, location guide, dress code and gift ideas.' },
+{ id: 'gender', label: 'Gender Reveal Invitations', blurb: 'Playful invitations for the big reveal, with the date, venue and RSVP.' },
+{ id: 'webinvite', label: 'Website Invitations', blurb: 'Invitation websites with RSVP and event details your guests can open from one link.' },
+{ id: 'webdev', label: 'Website Development', blurb: 'Websites built around your brand. Watch each one in action, then visit the live site.' },
+{ id: 'layout', label: 'Layout Works', blurb: 'Logos, photo restoration and graduation tarpaulins, and more graphic layouts.' },
+{ id: 'other', label: 'Other Commission Works', blurb: 'Infographics, custom jingles and Excel trackers made to order and many more.' }
+];
+const DATA = {"wedding": [{"src": "assets/ea564c87e7d3cae311987286a5b83487.mp4", "poster": "assets/b0f004c6dc03c50a926cf8ac88a3ae3a.jpg", "title": "Wedding invitation 1", "dur": "0:40"}, {"src": "assets/b68ba7ba70b1f8abd7c0c6ab9253a4a2.mp4", "poster": "assets/30848d9dac521bf9abc58f49c5c0d009.jpg", "title": "Wedding invitation 2", "dur": "0:26"}, {"src": "assets/dbe0ff19afc19d219154dfc05410ec23.mp4", "poster": "assets/c264d7e88133063fe2f7b23aa981e389.jpg", "title": "Wedding invitation 3", "dur": "1:30"}, {"src": "assets/e4c77c458cd269bb6d0d6b97f63c1894.mp4", "poster": "assets/9cd7ce21061229fa47696f2742926140.jpg", "title": "Wedding invitation 4", "dur": "2:02"}, {"src": "assets/128572885905d4ae257d1c377e7cf9f9.mp4", "poster": "assets/6c386cefeb4154f42f850814c8b53e94.jpg", "title": "Wedding invitation 5", "dur": "0:46"}, {"src": "assets/1ab94bc21ff0b77ab3c0ca08eb344e31.mp4", "poster": "assets/42bf5aaf448f8dbc879c56720cb10941.jpg", "title": "Wedding invitation 6", "dur": "1:29"}, {"src": "assets/9056212bb87c16f26bd8325bce727493.mp4", "poster": "assets/107f0769a5a47ba47288f39980751584.jpg", "title": "Wedding invitation 7", "dur": "3:09"}, {"src": "assets/c9046f33db18dac41ee1d6d30754eabf.mp4", "poster": "assets/0b8f6b4aaef5ae8639a34ff46faac94b.jpg", "title": "Wedding invitation 8", "dur": "2:02"}], "birthday": [{"src": "assets/55f170915b3eb6dad470828d0cea581b.mp4", "poster": "assets/eb401df3cfcc16a5cb87989afea76514.jpg", "title": "Rainbow party", "dur": "0:45"}, {"src": "assets/929e337c42307ed02ce3b1d38b3f6bd5.mp4", "poster": "assets/88c402980c2f87ae2b89e36b4e667a61.jpg", "title": "Butterfly kisses", "dur": "0:42"}, {"src": "assets/807c6ba788661d8dc990f9d96b2a326f.mp4", "poster": "assets/0c4d150419bb1e8f2708db7ed1cfeafd.jpg", "title": "Kuromi and friends", "dur": "0:27"}, {"src": "assets/8ce9ae114fdfae04725759a2be8e6fe7.mp4", "poster": "assets/5993306edb3ad00dfb93f7462239f19b.jpg", "title": "Minnie Mouse 1st birthday", "dur": "0:24"}, {"src": "assets/eb71a7f26f8cf81779f444035717c800.mp4", "poster": "assets/c63874d0bfb3f6488a1987612e416500.jpg", "title": "Roblox gamers", "dur": "0:36"}, {"src": "assets/4ee6e869e8d971d2ad4d87ddc8b3054d.mp4", "poster": "assets/0f0a3a93df5e1803c4ec597ed70eb3b2.jpg", "title": "Arcade party", "dur": "0:33"}, {"src": "assets/c74f8a2a8b502bd3880f807f5f961c45.mp4", "poster": "assets/e216a6354bd8ec83c13b05c6b3d3e932.jpg", "title": "Moana ocean adventure", "dur": "0:58"}, {"src": "assets/c2ff1fc00177bf09a82eaacad0f485c1.mp4", "poster": "assets/041dd8aabc16105d2e4203e2ffd2d04d.jpg", "title": "Blippi birthday", "dur": "0:44"}, {"src": "assets/1d1d34800e3d49fc3cecb4952fbfe244.mp4", "poster": "assets/e7d681dbfb24e99e48b7883b35d82f1f.jpg", "title": "Dedication and 1st birthday", "dur": "0:52"}, {"src": "assets/6cf18f823c6f2b3a51b51868cb1a905f.mp4", "poster": "assets/c7834040efc3e1da6e973234260b2272.jpg", "title": "Spider-Man birthday", "dur": "0:38"}, {"src": "assets/179e5109ef50b0a8d72625c7a7e1ddd3.mp4", "poster": "assets/4137f8cbb1c9693998fdcac2eef3ffd0.jpg", "title": "Safari adventure", "dur": "0:56"}, {"src": "assets/9bf49cc097f3c101669394af269d704a.mp4", "poster": "assets/8cc64e65fddd7ab359eadc02af1f40eb.jpg", "title": "Pastel clouds 1st birthday", "dur": "1:16"}, {"src": "assets/4ea11c81b9f238840e8c8dc39610bd12.mp4", "poster": "assets/88b55c5892018694a90b9ddbade9a144.jpg", "title": "Under the sea 1st birthday", "dur": "0:29"}, {"src": "assets/30c8d920c2f5bef92fafc6267df4fcd4.mp4", "poster": "assets/3c260c4208c3f22f0deeafe1d4036acc.jpg", "title": "Onederful 1st birthday", "dur": "0:54"}, {"src": "assets/6cf90d50b8689469732b186c2f2b6772.mp4", "poster": "assets/a70c9fcc3ef7289eb62c463ab0916648.jpg", "title": "Sanrio pink birthday", "dur": "0:45"}, {"src": "assets/95001f9fda5d4cfe3477b69bedb7e5c0.mp4", "poster": "assets/66baaae88b6223126570070bbffa2a5b.jpg", "title": "Royal castle birthday", "dur": "1:06"}, {"src": "assets/3777215341dea41ff77a3dc68b2e6a08.mp4", "poster": "assets/ddc81ae324aaa00f138ef3f8b26ba00e.jpg", "title": "Black and gold 45th birthday", "dur": "1:05"}, {"src": "assets/bb114fed39429114c2bf66b2ff950303.mp4", "poster": "assets/ea2ef76886de34ebf23db9f4ac67731e.jpg", "title": "Jollibee Fairytale Land", "dur": "0:23"}, {"src": "assets/07ce6f27610eef79a7c312c2b7a7e67e.mp4", "poster": "assets/fb8fda540c4d47e133a2d246c0cba9fa.jpg", "title": "Black and white 40th birthday", "dur": "0:41"}, {"src": "assets/fc77e496495d3e92c46bfa55e8e8cf74.mp4", "poster": "assets/7f35f7e7ef1b43a4b07dc5d9fe38ad34.jpg", "title": "Trolls birthday", "dur": "0:52"}, {"src": "assets/9522b9a6c4e3312a307459cc6620f200.mp4", "poster": "assets/0a35cd5dfcb13a659927995c9fca69f1.jpg", "title": "15th birthday lunch", "dur": "0:22"}, {"src": "assets/11082962500e440c98a9e4e47aa0122c.mp4", "poster": "assets/d45f0c99c19e1122cd0b15a103052002.jpg", "title": "Jolly Racers birthday", "dur": "0:54"}, {"src": "assets/ef295fd8f20c386882180bc6b9a08971.mp4", "poster": "assets/03ba3da7fd4b6c749e81c94256628628.jpg", "title": "Winnie the Pooh 1st birthday", "dur": "0:36"}, {"src": "assets/970d0ea47e66b1f6795f8bf7372912a6.mp4", "poster": "assets/283808f633c2d2d359f997ca00992a57.jpg", "title": "Butterfly garden birthday", "dur": "0:46"}, {"src": "assets/7179e44d22b57f04017f9dcdc326e3ea.mp4", "poster": "assets/2bcc15ca2af56f2b35839280a09e6621.jpg", "title": "Surprise 50th birthday", "dur": "1:17"}], "christening": [{"src": "assets/ab59280d2e2b5999d84a026dc2040896.mp4", "poster": "assets/4fa41f389ae7e85628935d01c515c1a1.jpg", "title": "Cocomelon christening", "dur": "0:30"}, {"src": "assets/cb42cf5854056c1d77041d091aea253a.mp4", "poster": "assets/8f6dbfdaa01f86bbb47f25641e8998cc.jpg", "title": "Teddy bear christening", "dur": "0:49"}, {"src": "assets/9c1431138a23c279e56ce86b235adf38.mp4", "poster": "assets/4af8aca879ed3381440bfd77493206b1.jpg", "title": "Boho rainbow christening", "dur": "0:56"}, {"src": "assets/29af0907676c47e4cba16e0769f99545.mp4", "poster": "assets/93947e133788bbc8ffc2c1e17ddf5c85.jpg", "title": "Blue balloon christening", "dur": "0:54"}, {"src": "assets/5e131e61667e22b166b6b358b1ada066.mp4", "poster": "assets/ec3e435ef99835ce203169f1c0fc39f5.jpg", "title": "Cocomelon double celebration", "dur": "1:00"}, {"src": "assets/3c7e8e04fd131ddb8cf6c08fc5261b0e.mp4", "poster": "assets/305cffdc2ab02748341f82facfe99653.jpg", "title": "Pokemon christening and birthday", "dur": "0:56"}, {"src": "assets/f5efd84c3a8a9621bb3e072b942c9dd9.mp4", "poster": "assets/472a9ffdddc7bf33387d9c844eb1722e.jpg", "title": "Christening and 1st birthday", "dur": "0:22"}, {"src": "assets/570d9ee328ee8edeb16611c898a8aea7.mp4", "poster": "assets/df62389079de265ef17fe8ac5dec6220.jpg", "title": "Double celebration", "dur": "1:21"}, {"src": "assets/7d3abf543cc1bd4a8c2308e696b6e4ec.mp4", "poster": "assets/4a3a4bac443cf57eadc0dd50a7e0af3d.jpg", "title": "Sesame Street theme", "dur": "0:54"}], "gender": [{"src": "assets/11782ab235cee39038e8e77fab5e42a3.mp4", "poster": "assets/15c5c79baeb833e399a0c9f91c9006c5.jpg", "title": "He or She reveal", "dur": "0:18"}, {"src": "assets/8e6497705a4402ceb49a2d7daed28bb6.mp4", "poster": "assets/5a4d634616ebef4ab24b3eff00f5ebe9.jpg", "title": "Motorbike gender reveal", "dur": "0:38"}], "debut": [{"src": "assets/d81c0c84cdead9319088f5182ebb1fe8.mp4", "poster": "assets/ed8658e8b05c1c86c758fa1b25ff1302.jpg", "title": "The Eighteens, floral and gold", "dur": "2:07"}, {"src": "assets/c063651d7fb2a80f76b4666aeb7158bd.mp4", "poster": "assets/ab4448137b655c1772ce3b73e3073fc1.jpg", "title": "Eighteen dances and candles", "dur": "0:25"}, {"src": "assets/22b4a0e46adbfe58da117fbd0a116b40.mp4", "poster": "assets/00f4dad90dcdf3cfb7a7c29518ea1e32.jpg", "title": "Pink floral 18th birthday", "dur": "2:58"}]};
+const PROJECTS = [{"name": "Manila Pampanga Go Taxi", "kind": "Private car service", "about": "A booking site for private car transfers between Manila, Pampanga and nearby destinations. It has popular routes, guest reviews, a trip booking form and one-tap chat on WhatsApp, Viber and KakaoTalk.", "host": "manilapampangagotaxi.com", "url": "https://manilapampangagotaxi.com", "video": "assets/61189d85ddc17769eacc046d4a5dc3be.mp4", "poster": "assets/f489c6a8666f4209b5bbf6857ead2f91.jpg", "hasVideo": true, "noVideo": false, "accent": "#2d4a3e"}, {"name": "Dr LB Dental Clinic", "kind": "Dental clinic", "about": "A clinic website with services, before and after results, accepted HMOs, branch locations, frequently asked questions and a clear call-to-book on every screen.", "host": "dr-lb-dental-clinic-sigma.vercel.app", "url": "https://dr-lb-dental-clinic-sigma.vercel.app", "video": "assets/c8124935374faa9a75152c5f997ca8a2.mp4", "poster": "assets/918e54c1e0fb1808685f3ff3007586a6.jpg", "hasVideo": true, "noVideo": false, "accent": "#2d4a3e"}, {"name": "What If Studios", "kind": "Creative studio", "about": "A bold site for a creative space and shoot studio, with a playground of studio spaces, a gallery of recent shoots, the production process and an inquiry form.", "host": "what-if-studios.vercel.app", "url": "https://what-if-studios.vercel.app", "video": "assets/6c48811743a7b15c35e3232f8975ec8c.mp4", "poster": "assets/fffef05b2243765570ce5222b3121785.jpg", "hasVideo": true, "noVideo": false, "accent": "#2d4a3e"}, {"name": "Blinds and Drapery Studio", "kind": "Made-to-measure window treatments", "about": "A showroom site for custom blinds, curtains and screens with an interactive window preview where visitors try styles, fabrics and lighting, then request a quotation. Measuring, making and installation are all explained.", "host": "blinds-and-drapery-studio.vercel.app", "url": "https://blinds-and-drapery-studio.vercel.app", "video": "", "poster": "", "hasVideo": false, "noVideo": true, "accent": "#8a6f4d"}, {"name": "Hollywood Barbers (Craig)", "kind": "Barbershop and salon", "about": "A barbershop site with a clear price list for men's and women's cuts, grooming and styling, plus a booking request builder that sends the chosen service to the shop by phone or email.", "host": "hollywood-barbers-craig.vercel.app", "url": "https://hollywood-barbers-craig.vercel.app", "video": "", "poster": "", "hasVideo": false, "noVideo": true, "accent": "#a32a24"}];
+const GALLERY = {"layout": [{"group": "Logo design", "src": "assets/07d2d3d4b39260a7c2041ebdc6e4c5ec.jpg", "title": "Logo designs for small businesses", "ratio": "1273 / 1800"}, {"group": "Photo restoration", "src": "assets/b8d28085584d0b74971d11de303a866e.jpg", "title": "Photo restoration and colorization", "ratio": "1200 / 630"}, {"group": "Graduation tarpaulins", "src": "assets/ba7220916980fb2efe6236be8aa43ad4.jpg", "title": "Graduation tarpaulin, Magna Cum Laude", "ratio": "1800 / 1200"}, {"group": "Graduation tarpaulins", "src": "assets/2f5a7f22097d0ed089f7c0876088bda0.jpg", "title": "Graduation tarpaulin, senior high", "ratio": "1800 / 1200"}], "other": [{"group": "Infographics", "src": "assets/70bd1d8d2033035f0770f8df906bdfcd.jpg", "title": "Infographic: Climate Change and the Philippines", "ratio": "1273 / 1800"}, {"group": "Infographics", "src": "assets/b1f3eb0c39bfaa519a0ba7e8312c212e.jpg", "title": "Research infographic: Green Technologies", "ratio": "1800 / 1273"}, {"group": "Jingle maker", "src": "assets/da581ea2dfab0b8ef54708e9dc80a519.jpg", "title": "Custom jingle and music maker", "ratio": "1264 / 843"}, {"group": "Excel jobs", "src": "assets/f62b6d00288af104aff593789e861084.jpg", "title": "Condo Hosting Tracker", "ratio": "1 / 1"}, {"group": "Excel jobs", "src": "assets/98fb655c9361fecbfc1cd44cd5007b4d.jpg", "title": "Ultimate Monthly Budget Tracker", "ratio": "1 / 1"}], "webdev": [{"group": "Website case study: Dagat", "src": "assets/eb70e486869f8401610fdd9681a56e32.jpg", "title": "Dagat case study: the concept", "ratio": "1080 / 1350"}, {"group": "Website case study: Dagat", "src": "assets/9f027822b839e8c2ab864f48d0f2d79f.jpg", "title": "Dagat case study, step 1: hero", "ratio": "1080 / 1350"}, {"group": "Website case study: Dagat", "src": "assets/c345650851c9c24df14abc2f1ffb6d85.jpg", "title": "Dagat case study, step 3: reservations", "ratio": "1080 / 1350"}, {"group": "Website case study: Dagat", "src": "assets/de5c1ffb387e1887ddd6da1dbd936efe.jpg", "title": "Dagat website on desktop and phone", "ratio": "1800 / 1039"}]};
+const active = this.state.active || 'wedding';
+const tabs = cats.map((c) => {
+const on = c.id === active;
+return {
+label: c.label,
+selected: on,
+bg: on ? 'var(--green)' : 'var(--surface)',
+fg: on ? '#ffffff' : 'var(--ink)',
+border: on ? 'var(--green)' : 'var(--chip-line)',
+pick: () => this.setState({ active: c.id })
+};
+});
+const cur = cats.find((c) => c.id === active) || cats[2];
+const videos = DATA[active] || [];
+const lb = this.state.lightbox;
+const items = (GALLERY[active] || []).map((g, i, arr) => ({
+group: g.group,
+src: g.src,
+title: g.title,
+ratio: g.ratio,
+startsGroup: i === 0 || arr[i - 1].group !== g.group,
+open: () => this.setState({ lightbox: { src: g.src, title: g.title } })
+}));
+return {
+tabs,
+videos,
+items,
+showVideos: videos.length > 0,
+showGallery: items.length > 0,
+showGalleryMore: active === 'webdev',
+showProjects: active === 'webdev',
+projects: PROJECTS,
+showEmpty: videos.length === 0 && items.length === 0,
+showLightbox: !!lb,
+lightboxSrc: lb ? lb.src : '',
+lightboxTitle: lb ? lb.title : '',
+closeLightbox: () => this.setState({ lightbox: null }),
+activeLabel: cur.label,
+activeBlurb: cur.blurb,
+loading: this.state.loading,
+showTop: this.state.showTop,
+goTop: () => this.goTop(),
+theme: this.state.theme,
+isDark: this.state.theme === 'dark',
+toggleTheme: () => this.toggleTheme()
+};
+}
+}
+
+DCMount(Component, document.getElementById('app'), document.getElementById('tpl').textContent);
+</script>
+</body>
+</html>

@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Avenue PH</title>
+<meta name="description" content="Digital Avenue PH: digital invitations, business websites and custom designs. Your Ideas. Our Digital Creativity.">
+<link rel="icon" href="assets/7eb93abb1194d9529c94ae337f9fd05d.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Poppins:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;font-family:'Poppins',system-ui,sans-serif;color:#2a2a2a;background:#2a2a2a}
+a{text-decoration:none}
+.link:hover{color:#ffffff}
+.link:focus-visible{outline:2px dashed #facc15;outline-offset:4px}
+/* From Uiverse.io by Pradeepsaranbishnoi - https://uiverse.io/Pradeepsaranbishnoi/tall-fish-38
+   MIT License, Copyright (c) Pradeepsaranbishnoi (Pradeep Saran)
+   Class names scoped with the da- prefix. */
+.da-hand {
+  --skin-color: #E4C560;
+  --tap-speed: 0.6s;
+  --tap-stagger: 0.1s;
+  position: relative;
+  width: 80px;
+  height: 60px;
+  margin-left: 80px;
+}
+.da-hand:before {
+  content: '';
+  display: block;
+  width: 180%;
+  height: 75%;
+  position: absolute;
+  top: 70%;
+  right: 20%;
+  background-color: black;
+  border-radius: 40px 10px;
+  filter: blur(10px);
+  opacity: 0.3;
+}
+.da-palm {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: var(--skin-color);
+  border-radius: 10px 40px;
+}
+.da-thumb {
+  position: absolute;
+  width: 120%;
+  height: 38px;
+  background-color: var(--skin-color);
+  bottom: -18%;
+  right: 1%;
+  transform-origin: calc(100% - 20px) 20px;
+  transform: rotate(-20deg);
+  border-radius: 30px 20px 20px 10px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+  border-left: 2px solid rgba(0, 0, 0, 0.1);
+}
+.da-thumb:after {
+  width: 20%;
+  height: 60%;
+  content: '';
+  background-color: rgba(255, 255, 255, 0.3);
+  position: absolute;
+  bottom: -8%;
+  left: 5px;
+  border-radius: 60% 10% 10% 30%;
+  border-right: 2px solid rgba(0, 0, 0, 0.05);
+}
+.da-finger {
+  position: absolute;
+  width: 80%;
+  height: 35px;
+  background-color: var(--skin-color);
+  bottom: 32%;
+  right: 64%;
+  transform-origin: 100% 20px;
+  animation-duration: calc(var(--tap-speed) * 2);
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  transform: rotate(10deg);
+}
+.da-finger:before {
+  content: '';
+  position: absolute;
+  width: 140%;
+  height: 30px;
+  background-color: var(--skin-color);
+  bottom: 8%;
+  right: 65%;
+  transform-origin: calc(100% - 20px) 20px;
+  transform: rotate(-60deg);
+  border-radius: 20px;
+}
+.da-finger:nth-child(1) { animation-delay: 0; filter: brightness(70%); animation-name: da-tap-upper-1; }
+.da-finger:nth-child(2) { animation-delay: var(--tap-stagger); filter: brightness(80%); animation-name: da-tap-upper-2; }
+.da-finger:nth-child(3) { animation-delay: calc(var(--tap-stagger) * 2); filter: brightness(90%); animation-name: da-tap-upper-3; }
+.da-finger:nth-child(4) { animation-delay: calc(var(--tap-stagger) * 3); filter: brightness(100%); animation-name: da-tap-upper-4; }
+@keyframes da-tap-upper-1 { 0%, 50%, 100% { transform: rotate(10deg) scale(0.4); } 40% { transform: rotate(50deg) scale(0.4); } }
+@keyframes da-tap-upper-2 { 0%, 50%, 100% { transform: rotate(10deg) scale(0.6); } 40% { transform: rotate(50deg) scale(0.6); } }
+@keyframes da-tap-upper-3 { 0%, 50%, 100% { transform: rotate(10deg) scale(0.8); } 40% { transform: rotate(50deg) scale(0.8); } }
+@keyframes da-tap-upper-4 { 0%, 50%, 100% { transform: rotate(10deg) scale(1); } 40% { transform: rotate(50deg) scale(1); } }
+.da-loading{position:fixed;top:0;right:0;bottom:0;left:0;z-index:100;background:var(--loader);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:56px}
+.da-loading-label{font-family:'Poppins',system-ui,sans-serif;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink)}
+.da-float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:50;display:flex;flex-direction:column;gap:12px;align-items:center}
+.da-fab{width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;border:0;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+/* Mascot cursor */
+html,body,body *,body *::before,body *::after{cursor:url(assets/484c52a8cb8b62e8d784aa6cdb1550ca.png) 8 6,auto !important}
+/* Theme tokens: light is the default look, dark is toggled by the sun and moon switch */
+.da-root{--bg:#f4f1f7;--surface:#ffffff;--lav:#d9cbe3;--ink:#2d4a3e;--text:#4a4a4f;--strong:#2a2a2a;--accent:#17795b;--dark:#2a2a2a;--green:#2d4a3e;--green-card:#365a4a;--footer:#222222;--chip-line:#cfc6d8;--loader:#f4f1f7;color-scheme:light}
+.da-root[data-theme="dark"]{--bg:#17171a;--surface:#222226;--lav:#272131;--ink:#bfe9d6;--text:#c9c6d0;--strong:#f1eff5;--accent:#5fd1a8;--dark:#111113;--green:#2c5242;--green-card:#366050;--footer:#0c0c0e;--chip-line:#3b3b44;--loader:#17171a;color-scheme:dark}
+.da-root,.da-root section,.da-root article,.da-root figure,.da-root header,.da-root footer,.da-root div,.da-root h1,.da-root h2,.da-root h3,.da-root h4,.da-root p,.da-root span,.da-root blockquote,.da-root figcaption,.da-root strong{transition:background-color .6s ease,color .6s ease,border-color .6s ease}
+/* 3D press buttons: effect from Uiverse.io button, each button keeps its own color */
+.btn,.tab,.da-fab{
+  --edge:#292524;--ring:#fafaf9;
+  position:relative;isolation:isolate;
+  transform:translate(-4px,-4px);
+  outline:2px solid transparent;outline-offset:5px;
+  transition:transform 150ms ease,box-shadow 150ms ease;
+  box-shadow:
+  0 0 0 1px var(--edge),
+  0.5px 0.5px 0 1px var(--edge),
+  1px 1px 0 1px var(--edge),
+  1.5px 1.5px 0 1px var(--edge),
+  2px 2px 0 1px var(--edge),
+  2.5px 2.5px 0 1px var(--edge),
+  3px 3px 0 1px var(--edge),
+  0 0 0 3px var(--ring),
+  0.5px 0.5px 0 3px var(--ring),
+  1px 1px 0 3px var(--ring),
+  1.5px 1.5px 0 3px var(--ring),
+  2px 2px 0 3px var(--ring),
+  2.5px 2.5px 0 3px var(--ring),
+  3px 3px 0 3px var(--ring),
+  3.5px 3.5px 0 3px var(--ring),
+  4px 4px 0 3px var(--ring);
+}
+.btn:hover,.tab:hover,.da-fab:hover{transform:translate(0,0);box-shadow:0 0 0 1px var(--edge),0 0 0 3px var(--ring)}
+.btn:active,.tab:active,.da-fab:active{outline-color:#facc15}
+.btn:focus-visible,.tab:focus-visible,.da-fab:focus-visible{outline:2px dashed #facc15;outline-offset:5px}
+.btn::before,.tab::before,.da-fab::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;border-radius:inherit;opacity:.5;z-index:-1;pointer-events:none;background-image:radial-gradient(rgb(255 255 255 / 80%) 20%,transparent 20%),radial-gradient(rgb(255 255 255 / 100%) 20%,transparent 20%);background-position:0 0,4px 4px;background-size:8px 8px;mix-blend-mode:hard-light;animation:da-dots .5s infinite linear}
+.btn-ghost::before{opacity:.14}
+@keyframes da-dots{0%{background-position:0 0,4px 4px}100%{background-position:8px 0,12px 4px}}
+@media (prefers-reduced-motion:reduce){.btn::before,.tab::before,.da-fab::before{animation:none}}
+/* From Uiverse.io by abinandhs_7835 - https://uiverse.io/abinandhs_7835/shy-fox-63
+   MIT License, Copyright (c) abinandhs_7835 (Aion)
+   Class names scoped with the da-ts- prefix. */
+.da-ts-theme-switch {
+  position: relative;
+  display: inline-block;
+  width: 90px;
+  height: 90px;
+  cursor: pointer;
+  border-radius: 50%;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.15));
+  -webkit-tap-highlight-color: transparent;
+}
+.da-ts-theme-switch input { opacity: 0; width: 0; height: 0; position: absolute; }
+.da-ts-switch-bg {
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  border-radius: 50%; overflow: hidden; border: 4px solid #ffffff;
+  box-shadow: inset 0 6px 12px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(180deg, #5ab5e6 0%, #aee0ff 100%);
+  z-index: 1; transition: border-color 0.8s ease;
+}
+.da-ts-switch-bg::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, #0b1325 0%, #1a2845 100%);
+  opacity: 0; transition: opacity 0.8s ease; z-index: -1;
+}
+.da-ts-sky-vault {
+  position: absolute; width: 100%; height: 200%; top: 0; left: 0;
+  transform-origin: 50% 50%;
+  transition: transform 0.9s cubic-bezier(0.5, 0.1, 0.3, 1.2); z-index: 2;
+}
+.da-ts-sun, .da-ts-moon { position: absolute; width: 28px; height: 28px; left: calc(50% - 14px); border-radius: 50%; }
+.da-ts-sun {
+  top: 12px; background: linear-gradient(145deg, #fffcf0, #ffd300);
+  box-shadow: 0 0 15px rgba(255, 211, 0, 0.6), inset -2px -2px 6px rgba(0, 0, 0, 0.1);
+}
+.da-ts-moon {
+  bottom: 12px; background: linear-gradient(145deg, #e2e2e5, #8a8e94);
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.4), inset -2px -2px 6px rgba(0, 0, 0, 0.3);
+  transform: rotate(180deg);
+}
+.da-ts-craters { position: absolute; width: 100%; height: 100%; }
+.da-ts-crater {
+  position: absolute; background: #7a7e85; border-radius: 50%;
+  box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.4), inset -1px -1px 2px rgba(255, 255, 255, 0.8);
+}
+.da-ts-crater-1 { width: 8px; height: 8px; top: 6px; left: 6px; }
+.da-ts-crater-2 { width: 5px; height: 5px; top: 16px; left: 5px; }
+.da-ts-crater-3 { width: 6px; height: 6px; top: 15px; left: 16px; }
+.da-ts-sky-clouds { position: absolute; width: 100%; height: 100%; transition: 0.8s ease; opacity: 1; z-index: 1; }
+.da-ts-cloud { position: absolute; background: white; border-radius: 20px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); }
+.da-ts-cloud-1 { width: 32px; height: 12px; top: 32px; left: -8px; }
+.da-ts-cloud-1::before { content: ""; position: absolute; width: 16px; height: 16px; background: white; border-radius: 50%; top: -7px; left: 8px; }
+.da-ts-cloud-2 { width: 26px; height: 10px; top: 50px; right: -6px; }
+.da-ts-cloud-2::before { content: ""; position: absolute; width: 14px; height: 14px; background: white; border-radius: 50%; top: -6px; left: 6px; }
+.da-ts-sky-stars { position: absolute; width: 100%; height: 100%; transition: 0.8s ease; opacity: 0; transform: translateY(-15px); z-index: 1; }
+.da-ts-star { position: absolute; background: white; border-radius: 50%; box-shadow: 0 0 3px white; }
+.da-ts-star-1 { width: 2px; height: 2px; top: 18px; left: 18px; }
+.da-ts-star-2 { width: 3px; height: 3px; top: 28px; left: 60px; }
+.da-ts-star-3 { width: 2px; height: 2px; top: 45px; left: 22px; }
+.da-ts-star-4 { width: 1.5px; height: 1.5px; top: 18px; left: 45px; }
+.da-ts-landscape { position: absolute; bottom: 0; left: 0; width: 100%; height: 50%; z-index: 3; pointer-events: none; }
+.da-ts-mountain {
+  position: absolute; bottom: 12px; width: 0; height: 0;
+  border-left: 24px solid transparent; border-right: 24px solid transparent;
+  transition: border-bottom-color 0.8s ease;
+}
+.da-ts-mountain-1 { left: -8px; border-bottom: 42px solid #4ca382; }
+.da-ts-mountain-2 { right: -8px; border-bottom: 32px solid #65b899; }
+.da-ts-terrain {
+  position: absolute; bottom: -20px; left: -15px; width: 120px; height: 40px;
+  background: #348e6a; border-radius: 50%; transition: background 0.8s ease;
+}
+.da-ts-tree { position: absolute; width: 18px; height: 26px; filter: drop-shadow(1px 2px 1px rgba(0, 0, 0, 0.25)); z-index: 4; }
+.da-ts-tree::before {
+  content: ""; position: absolute; top: 0; left: 0; width: 100%; height: 85%;
+  background: linear-gradient(90deg, #3aa673 0%, #236b47 50%, #15452d 100%);
+  clip-path: polygon(50% 0%, 80% 35%, 60% 35%, 90% 70%, 65% 70%, 100% 100%, 0% 100%, 35% 70%, 10% 70%, 40% 35%, 20% 35%);
+  transition: background 0.8s ease;
+}
+.da-ts-tree::after {
+  content: ""; position: absolute; bottom: 0; left: 40%; width: 20%; height: 15%;
+  background: linear-gradient(90deg, #704629 0%, #4a2d1a 100%);
+  transition: background 0.8s ease; border-radius: 1px;
+}
+.da-ts-tree-1 { left: 14px; bottom: 12px; transform: scale(0.85); }
+.da-ts-tree-2 { right: 18px; bottom: 14px; transform: scale(1.05); }
+.da-ts-tree-3 { left: 32px; bottom: 7px; transform: scale(0.65); z-index: 5; }
+.da-ts-tree-3::before { background: linear-gradient(90deg, #2d8a5c 0%, #1a5436 50%, #0f3621 100%); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg { border-color: #2a3b5c; }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg::before { opacity: 1; }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-sky-vault { transform: rotate(180deg); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-sky-clouds { opacity: 0; transform: translateY(15px); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-sky-stars { opacity: 1; transform: translateY(0); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-mountain-1 { border-bottom-color: #162238; }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-mountain-2 { border-bottom-color: #1e2c45; }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-terrain { background: #0d1526; }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-tree::before { background: linear-gradient(90deg, #1a283b 0%, #101a29 50%, #070c14 100%); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-tree-3::before { background: linear-gradient(90deg, #131e2e 0%, #0b121f 50%, #05080f 100%); }
+.da-ts-theme-switch input:checked + .da-ts-switch-bg .da-ts-landscape .da-ts-tree::after { background: linear-gradient(90deg, #111a26 0%, #080d14 100%); }
+.da-ts-slot{position:relative;width:56px;height:56px;flex:0 0 56px}
+.da-ts-slot .da-ts-theme-switch{transform:scale(.62);transform-origin:top left}
+.da-ts-theme-switch input:focus-visible + .da-ts-switch-bg{outline:2px dashed #facc15;outline-offset:3px}
+</style>
+
+</head>
+<body style="margin:0">
+<div id="app"></div>
+<script type="text/x-template" id="tpl">
+
+
+<div class="da-root" data-theme="{{ theme }}" style="width:100%;display:flex;flex-direction:column;background:var(--bg)">
+
+<!-- Loader: From Uiverse.io by Pradeepsaranbishnoi - https://uiverse.io/Pradeepsaranbishnoi/tall-fish-38 (MIT License, Copyright (c) Pradeepsaranbishnoi (Pradeep Saran)) -->
+<sc-if value="{{ loading }}" hint-placeholder-val="{{ false }}">
+<div class="da-loading" role="status" aria-label="Loading the page">
+<div class="da-hand">
+<div class="da-finger"></div>
+<div class="da-finger"></div>
+<div class="da-finger"></div>
+<div class="da-finger"></div>
+<div class="da-palm"></div>
+<div class="da-thumb"></div>
+</div>
+<div class="da-loading-label">Loading</div>
+</div>
+</sc-if>
+
+<!-- FLOATING BUTTONS -->
+<div class="da-float">
+<sc-if value="{{ showTop }}" hint-placeholder-val="{{ false }}">
+<button type="button" class="da-fab" aria-label="Back to top" onClick="{{ goTop }}" style="background:#2a2a2a;color:#ffffff">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg>
+</button>
+</sc-if>
+<a class="da-fab" href="https://wa.me/639693543401" aria-label="Chat with us on WhatsApp, 0969 354 3401" style="background:#1f9d55">
+<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 00-7.8 13.5L3 21l4.6-1.2A9 9 0 1012 3z"></path><path d="M9.2 8.4c.3-.4.7-.3.9.1l.7 1.4c.1.3 0 .5-.2.7l-.5.6c.6 1.2 1.6 2.1 2.8 2.7l.6-.6c.2-.2.5-.3.7-.1l1.4.7c.4.2.4.6.1.9-.6.8-1.6 1.1-2.6.8-2.3-.7-4.3-2.7-5-5-.2-.7 0-1.6.6-2.2z" fill="#ffffff" stroke="none"></path></svg>
+</a>
+<a class="da-fab" href="https://m.me/digitalavenuephp" aria-label="Message us on Facebook Messenger" style="background:#0a7cff">
+<svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C7 3 3.5 6.6 3.5 11c0 2.3 1 4.3 2.6 5.7V21l3-1.6c.9.2 1.8.4 2.9.4 5 0 8.5-3.6 8.5-8S17 3 12 3z" fill="#ffffff"></path><path d="M7.4 13.4l3.2-3.4 2 2 3.3-2.6-3.2 3.5-2-2z" fill="#0a7cff"></path></svg>
+</a>
+</div>
+
+
+<!-- HERO -->
+<section style="background:var(--dark);color:#f3f1f6;padding:0 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:56px;padding:28px 0 88px">
+<nav style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+<div style="display:flex;align-items:center;gap:12px">
+<img src="assets/7eb93abb1194d9529c94ae337f9fd05d.png" alt="Digital Avenue PH logo" style="width:64px;height:64px;object-fit:cover;border-radius:12px">
+<span style="font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:#d8d4de">Digital Avenue PH</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:28px;font-size:14px;align-items:center">
+<a class="link" href="#services" style="color:#d8d4de">Services</a>
+<a class="link" href="works.html" style="color:#d8d4de">Works</a>
+<a class="link" href="#reviews" style="color:#d8d4de">Reviews</a>
+<a class="link" href="#contact" style="color:#d8d4de">Contact</a>
+<!-- Theme switch: From Uiverse.io by abinandhs_7835 - https://uiverse.io/abinandhs_7835/shy-fox-63 (MIT License, Copyright (c) abinandhs_7835 (Aion)) -->
+<div class="da-ts-slot">
+<label class="da-ts-theme-switch" aria-label="Switch between light and dark mode" title="Light or dark mode">
+<input type="checkbox" checked="{{ isDark }}" onChange="{{ toggleTheme }}">
+<div class="da-ts-switch-bg">
+<div class="da-ts-sky-stars">
+<div class="da-ts-star da-ts-star-1"></div>
+<div class="da-ts-star da-ts-star-2"></div>
+<div class="da-ts-star da-ts-star-3"></div>
+<div class="da-ts-star da-ts-star-4"></div>
+</div>
+<div class="da-ts-sky-clouds">
+<div class="da-ts-cloud da-ts-cloud-1"></div>
+<div class="da-ts-cloud da-ts-cloud-2"></div>
+</div>
+<div class="da-ts-sky-vault">
+<div class="da-ts-sun"></div>
+<div class="da-ts-moon">
+<div class="da-ts-craters">
+<div class="da-ts-crater da-ts-crater-1"></div>
+<div class="da-ts-crater da-ts-crater-2"></div>
+<div class="da-ts-crater da-ts-crater-3"></div>
+</div>
+</div>
+</div>
+<div class="da-ts-landscape">
+<div class="da-ts-mountain da-ts-mountain-1"></div>
+<div class="da-ts-mountain da-ts-mountain-2"></div>
+<div class="da-ts-terrain"></div>
+<div class="da-ts-tree da-ts-tree-1"></div>
+<div class="da-ts-tree da-ts-tree-2"></div>
+<div class="da-ts-tree da-ts-tree-3"></div>
+</div>
+</div>
+</label>
+</div>
+</div>
+</nav>
+
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:48px">
+<div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:28px">
+<div style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#5fd1a8">Business Websites · Digital Invitations · Custom Designs</div>
+<h1 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(40px,6vw,76px);line-height:1.05;color:#ffffff;text-wrap:balance">Your Ideas.<br><span style="font-style:italic;color:#5fd1a8">Our Digital Creativity.</span></h1>
+<p style="margin:0;max-width:520px;font-size:17px;line-height:1.7;color:#d8d4de">We turn your plans into invitations, websites and designs that look like you meant every detail. Tell us the idea. We handle the rest.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px">
+<a class="btn" href="https://www.facebook.com/digitalavenuephp" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:#5fd1a8;color:#1d2a25;border-radius:999px;font-weight:600;font-size:15px">Message us on Facebook</a>
+<a class="btn btn-ghost" href="works.html" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border:1px solid #6b6b6b;color:#f3f1f6;border-radius:999px;font-weight:500;font-size:15px">View our works</a>
+</div>
+</div>
+<div style="flex:1 1 320px;min-width:0;display:flex;justify-content:center">
+<img src="assets/7eb93abb1194d9529c94ae337f9fd05d.png" alt="Digital Avenue PH monogram" style="width:100%;max-width:440px;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:28px">
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" style="background:var(--bg);padding:96px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:14px;max-width:640px">
+<div style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600">What we make</div>
+<h2 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(30px,4vw,46px);line-height:1.15;color:var(--ink);text-wrap:balance">Five ways we bring your ideas to life</h2>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+<div style="grid-column:1 / -1;background:var(--surface);border-radius:20px;padding:32px;display:flex;flex-wrap:wrap;align-items:center;gap:32px">
+<div style="flex:1 1 260px;max-width:340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke:var(--accent)"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+<h3 style="margin:0;font-family:'Lora',Georgia,serif;font-size:24px;color:var(--ink)">Customized Invitations</h3>
+<p style="margin:0;font-size:15px;line-height:1.7;color:var(--text)">Birthdays, weddings, baptisms, debuts and anniversaries, designed around your theme, colors and story.</p>
+<p style="margin:0;font-size:14px;line-height:1.6;color:var(--accent);font-weight:500">Sent by chat on Messenger, Viber or WhatsApp. Swipe to see how a guest sees it.</p>
+</div>
+<div tabindex="0" role="region" aria-label="Sample invitation screens, scroll sideways" style="flex:3 1 420px;min-width:0;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px">
+<img src="assets/627696decbc3c7cd46aa187643e8ad9b.jpg" alt="Messenger chat showing a birthday and christening video invitation being sent" loading="lazy" style="flex:0 0 210px;width:210px;height:auto;aspect-ratio:810 / 1012;border-radius:16px;scroll-snap-align:start;display:block;background:var(--bg)">
+<img src="assets/acf8b19eaabeb5fe02f4f3007e783c0b.jpg" alt="Video invitation with music and animation, a birthday and christening cover" loading="lazy" style="flex:0 0 210px;width:210px;height:auto;aspect-ratio:810 / 1012;border-radius:16px;scroll-snap-align:start;display:block;background:var(--bg)">
+<img src="assets/424a99792ce14993aaa156eea8e7e038.jpg" alt="Invitation screen with the venue photo and address" loading="lazy" style="flex:0 0 210px;width:210px;height:auto;aspect-ratio:810 / 1012;border-radius:16px;scroll-snap-align:start;display:block;background:var(--bg)">
+<img src="assets/61b478634aa06894882f258a2d302a82.jpg" alt="Invitation RSVP screen with a QR code guests scan" loading="lazy" style="flex:0 0 210px;width:210px;height:auto;aspect-ratio:810 / 1012;border-radius:16px;scroll-snap-align:start;display:block;background:var(--bg)">
+<img src="assets/669a294b5fc92ce13ecb162bd452a955.jpg" alt="Closing screen of the invitation with a see you there message" loading="lazy" style="flex:0 0 210px;width:210px;height:auto;aspect-ratio:810 / 1012;border-radius:16px;scroll-snap-align:start;display:block;background:var(--bg)">
+</div>
+</div>
+<div style="grid-column:1 / -1;background:var(--surface);border-radius:20px;padding:32px;display:flex;flex-wrap:wrap;align-items:center;gap:32px">
+<div style="flex:1 1 260px;max-width:340px;min-width:0;display:flex;flex-direction:column;gap:14px">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke:var(--accent)"><rect x="3" y="4" width="18" height="16" rx="2"></rect><path d="M3 9h18M7 6.5h.01M10 6.5h.01"></path></svg>
+<h3 style="margin:0;font-family:'Lora',Georgia,serif;font-size:24px;color:var(--ink)">Website Design</h3>
+<p style="margin:0;font-size:15px;line-height:1.7;color:var(--text)">Business sites and wedding websites that match your brand or your printed invitation, ready to share with one link.</p>
+</div>
+<div style="background:var(--surface);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke:var(--accent)"><rect x="7" y="2.5" width="10" height="19" rx="2"></rect><path d="M10.5 10.5l4 2.5-4 2.5z"></path></svg>
+<h3 style="margin:0;font-family:'Lora',Georgia,serif;font-size:24px;color:var(--ink)">Digital Invitations</h3>
+<p style="margin:0;font-size:15px;line-height:1.7;color:var(--text)">Video and web invitations your guests open on their phones, with event details, location and RSVP in one place.</p>
+<a class="btn" href="works.html" style="align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 24px;background:#2d4a3e;color:#ffffff;border-radius:999px;font-weight:600;font-size:14px">See more samples</a>
+</div>
+<div style="flex:3 1 420px;min-width:0;display:flex;flex-wrap:wrap;gap:20px">
+<figure style="margin:0;flex:1 1 170px;max-width:240px;min-width:0;display:flex;flex-direction:column;gap:10px">
+<video src="assets/aa9104ca1c8dd75cbf80d17aff0f5acb.mp4" poster="assets/9dc302bf1ce5872f22fffb95d0d0a19a.jpg" controls="" playsinline="" preload="none" style="display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:var(--dark)"></video>
+<figcaption style="font-size:14px;font-weight:600;color:var(--ink)">Wedding</figcaption>
+</figure>
+<figure style="margin:0;flex:1 1 170px;max-width:240px;min-width:0;display:flex;flex-direction:column;gap:10px">
+<video src="assets/87265c9f8203507b5b6a46db84e96c1b.mp4" poster="assets/78caf624348b33b7a13a4d7cdbf892f2.jpg" controls="" playsinline="" preload="none" style="display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:var(--dark)"></video>
+<figcaption style="font-size:14px;font-weight:600;color:var(--ink)">Debut</figcaption>
+</figure>
+<figure style="margin:0;flex:1 1 170px;max-width:240px;min-width:0;display:flex;flex-direction:column;gap:10px">
+<video src="assets/6ba8f698802255dfb5eac35112346325.mp4" poster="assets/2b81afdf1d64660eb23074226a0100c3.jpg" controls="" playsinline="" preload="none" style="display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:var(--dark)"></video>
+<figcaption style="font-size:14px;font-weight:600;color:var(--ink)">Birthday and christening</figcaption>
+</figure>
+</div>
+</div>
+<div style="background:var(--surface);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke:var(--accent)"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"></path><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"></path></svg>
+<h3 style="margin:0;font-family:'Lora',Georgia,serif;font-size:24px;color:var(--ink)">Digital Products</h3>
+<p style="margin:0;font-size:15px;line-height:1.7;color:var(--text)">Ready-to-use digital files and templates you can download and customize for your own events and business.</p>
+</div>
+<div style="background:var(--surface);border-radius:20px;padding:32px;display:flex;flex-direction:column;gap:14px">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke:var(--accent)"><path d="M4 20l4.5-1 10-10a2.1 2.1 0 00-3-3l-10 10z"></path><path d="M14 7l3 3"></path></svg>
+<h3 style="margin:0;font-family:'Lora',Georgia,serif;font-size:24px;color:var(--ink)">Graphic Design &amp; Layouts</h3>
+<p style="margin:0;font-size:15px;line-height:1.7;color:var(--text)">Posters, layouts and custom graphics made to your brief, with design approval at each step.</p>
+</div>
+<div style="background:var(--green);border-radius:20px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:20px">
+<h3 style="margin:0;font-family:'Lora',Georgia,serif;font-style:italic;font-size:26px;line-height:1.3;color:#ffffff">Have something else in mind?</h3>
+<p style="margin:0;font-size:15px;line-height:1.7;color:#d9e6df">Send us your idea and we will tell you what we can do with it.</p>
+<a class="btn" href="https://www.facebook.com/digitalavenuephp" style="align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 24px;background:#ffffff;color:#2d4a3e;border-radius:999px;font-weight:600;font-size:14px">Message us</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SHOWCASE -->
+<section style="background:var(--lav);padding:96px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:48px">
+<div style="flex:1 1 360px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<div style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600">Digital invitations</div>
+<h2 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(30px,4vw,46px);line-height:1.15;color:var(--ink);text-wrap:balance">Invitations that <span style="font-style:italic;color:var(--accent)">come to life</span></h2>
+<p style="margin:0;font-size:16px;line-height:1.7;color:var(--text)">Your guests get a video or website invitation that opens on any phone. It carries your theme, your photos and every detail they need, from the schedule to the venue.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px;font-size:13px;font-weight:500">
+<span style="padding:8px 16px;border-radius:999px;background:var(--green);color:#ffffff">Video</span>
+<span style="padding:8px 16px;border-radius:999px;background:var(--green);color:#ffffff">Website</span>
+<span style="padding:8px 16px;border-radius:999px;background:var(--surface);color:var(--ink)">Birthday</span>
+<span style="padding:8px 16px;border-radius:999px;background:var(--surface);color:var(--ink)">Wedding</span>
+<span style="padding:8px 16px;border-radius:999px;background:var(--surface);color:var(--ink)">Baptism</span>
+<span style="padding:8px 16px;border-radius:999px;background:var(--surface);color:var(--ink)">Debut</span>
+<span style="padding:8px 16px;border-radius:999px;background:var(--surface);color:var(--ink)">Anniversary</span>
+</div>
+<div>
+<a class="btn" href="works.html" style="display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:#2d4a3e;color:#ffffff;border-radius:999px;font-weight:600;font-size:15px">Watch wedding invitation samples</a>
+</div>
+</div>
+<div style="flex:1.4 1 420px;min-width:0">
+<img src="assets/965d1b8b19b33be3b17f5310533d7c28.png" alt="Sample digital invitations for a birthday, a wedding and a debut shown on phone screens" style="width:100%;height:auto;border-radius:24px;display:block;box-shadow:0 24px 60px rgba(45,74,62,.18)">
+</div>
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section style="background:var(--bg);padding:96px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+<h2 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(30px,4vw,46px);line-height:1.15;color:var(--ink);max-width:640px;text-wrap:balance">Simple from message to finished design</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px">
+<div style="display:flex;flex-direction:column;gap:12px;border-top:2px solid var(--ink);padding-top:20px">
+<div style="font-family:'Lora',Georgia,serif;font-style:italic;font-size:20px;color:var(--accent)">First</div>
+<h3 style="margin:0;font-size:19px;font-weight:600;color:var(--strong)">Tell us your idea</h3>
+<p style="margin:0;font-size:15px;line-height:1.7;color:var(--text)">Message our Facebook page with your event, theme and the details you want included.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;border-top:2px solid var(--ink);padding-top:20px">
+<div style="font-family:'Lora',Georgia,serif;font-style:italic;font-size:20px;color:var(--accent)">Then</div>
+<h3 style="margin:0;font-size:19px;font-weight:600;color:var(--strong)">Approve the design</h3>
+<p style="margin:0;font-size:15px;line-height:1.7;color:var(--text)">We send progress updates and ask for your approval before anything is final. Revisions are welcome.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:12px;border-top:2px solid var(--ink);padding-top:20px">
+<div style="font-family:'Lora',Georgia,serif;font-style:italic;font-size:20px;color:var(--accent)">Finally</div>
+<h3 style="margin:0;font-size:19px;font-weight:600;color:var(--strong)">Share it with everyone</h3>
+<p style="margin:0;font-size:15px;line-height:1.7;color:var(--text)">Receive your finished invitation, website or layout, ready to send to your guests or customers.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" style="background:var(--green);padding:96px 24px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-direction:column;gap:14px;max-width:680px">
+<div style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#9fe3c8;font-weight:600">Recommended on Facebook</div>
+<h2 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(30px,4vw,46px);line-height:1.15;color:#ffffff;text-wrap:balance">What our clients say</h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px">
+<figure style="margin:0;background:var(--green-card);border-radius:20px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px">
+<blockquote style="margin:0;font-size:16px;line-height:1.7;color:#ffffff">We had such an amazing experience with Digital Avenue! They made our digital invitation absolutely beautiful, even better than we imagined. Every detail was carefully done.</blockquote>
+<figcaption style="font-size:14px;color:#c9e6da"><strong style="color:#ffffff;font-weight:600">Precious May</strong><br>Digital invitation · February 18</figcaption>
+</figure>
+<figure style="margin:0;background:var(--green-card);border-radius:20px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px">
+<blockquote style="margin:0;font-size:16px;line-height:1.7;color:#ffffff">Highly recommended for a wedding website. Always responsive and the website design they made for us matched our physical invitation. Very happy with the result!</blockquote>
+<figcaption style="font-size:14px;color:#c9e6da"><strong style="color:#ffffff;font-weight:600">Noelson Reyes</strong><br>Wedding website · June 29</figcaption>
+</figure>
+<figure style="margin:0;background:var(--green-card);border-radius:20px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px">
+<blockquote style="margin:0;font-size:16px;line-height:1.7;color:#ffffff">Highly recommended for their professionalism and creativity. Talagang pinakinggan ang mga requests ko. Tsaka palaging may update sa progress nila, pati na rin sa pag-ask ng approval of designs. Beyond satisfaction.</blockquote>
+<figcaption style="font-size:14px;color:#c9e6da"><strong style="color:#ffffff;font-weight:600">Marinelle Victorio Iglesia</strong><br>April 30, 2024</figcaption>
+</figure>
+<figure style="margin:0;background:var(--green-card);border-radius:20px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px">
+<blockquote style="margin:0;font-size:16px;line-height:1.7;color:#ffffff">Mabilis sila mag reply. Kahit ang dami kong pa-ulit-ulit na request, mabilis din nila gawin.</blockquote>
+<figcaption style="font-size:14px;color:#c9e6da"><strong style="color:#ffffff;font-weight:600">Candy Patricio Dote</strong><br>October 14</figcaption>
+</figure>
+<figure style="margin:0;background:var(--green-card);border-radius:20px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px">
+<blockquote style="margin:0;font-size:16px;line-height:1.7;color:#ffffff">Fast, affordable and great service. Had a smooth transaction with Digital Avenue. Super creative and fun digital invites.</blockquote>
+<figcaption style="font-size:14px;color:#c9e6da"><strong style="color:#ffffff;font-weight:600">Doreen Zules</strong><br>May 2, 2024</figcaption>
+</figure>
+<figure style="margin:0;background:var(--green-card);border-radius:20px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:24px">
+<blockquote style="margin:0;font-size:16px;line-height:1.7;color:#ffffff">Highly recommended! Was blessed by affordable pricing and outstanding service. I highly recommend them to anyone looking for quality service at a great price.</blockquote>
+<figcaption style="font-size:14px;color:#c9e6da"><strong style="color:#ffffff;font-weight:600">Monique Espina-Booc</strong><br>May 1, 2024</figcaption>
+</figure>
+</div>
+<div>
+<a class="btn btn-ghost" href="https://www.facebook.com/digitalavenuephp" style="display:inline-flex;align-items:center;min-height:44px;padding:0 24px;border:1px solid #9fe3c8;color:#ffffff;border-radius:999px;font-weight:500;font-size:14px">Read all reviews on Facebook</a>
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section style="background:var(--bg);padding:96px 24px">
+<div style="max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:56px">
+<div style="flex:0 1 260px;min-width:0;display:flex;justify-content:center">
+<img src="assets/a5532199023a8429fcca7cfacc905af2.png" alt="Digital Avenue mascot waving a peace sign" style="width:100%;max-width:240px;height:auto">
+</div>
+<div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:18px">
+<div style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600">About us</div>
+<h2 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(28px,3.6vw,40px);line-height:1.2;color:var(--ink);text-wrap:balance">A small creative team made for your big days</h2>
+<p style="margin:0;font-size:16px;line-height:1.75;color:var(--text)">Digital Avenue started in October 2023 with one goal: help people share their plans in a way that feels personal. We make digital invitations, business websites and custom designs, and we stay in touch with you from the first message to the final file.</p>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:var(--dark);color:#f3f1f6;padding:96px 24px">
+<div style="max-width:1000px;margin:0 auto;display:flex;flex-direction:column;gap:44px;align-items:center;text-align:center">
+<h2 style="margin:0;font-family:'Lora',Georgia,serif;font-weight:600;font-size:clamp(32px,5vw,56px);line-height:1.1;color:#ffffff;text-wrap:balance">Ready to bring your idea <span style="font-style:italic;color:#5fd1a8">to life?</span></h2>
+<p style="margin:0;max-width:520px;font-size:16px;line-height:1.7;color:#d8d4de">The fastest way to reach us is a message on our Facebook page.</p>
+<div style="width:100%;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;text-align:left">
+<a class="btn btn-ghost" href="https://www.facebook.com/digitalavenuephp" style="display:flex;flex-direction:column;gap:8px;padding:28px;border:1px solid #4a4a4a;border-radius:20px;color:#f3f1f6">
+<span style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#5fd1a8;font-weight:600">Facebook</span>
+<span style="font-size:17px;font-weight:500">Digital Avenue</span>
+<span style="font-size:14px;color:#c4c0cb">facebook.com/digitalavenuephp</span>
+</a>
+<a class="btn btn-ghost" href="https://www.tiktok.com/@digitalavenueph" style="display:flex;flex-direction:column;gap:8px;padding:28px;border:1px solid #4a4a4a;border-radius:20px;color:#f3f1f6">
+<span style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#5fd1a8;font-weight:600">TikTok</span>
+<span style="font-size:17px;font-weight:500">@digitalavenueph</span>
+<span style="font-size:14px;color:#c4c0cb">See our latest work</span>
+</a>
+<a class="btn btn-ghost" href="mailto:digitalavenueofficialph@gmail.com" style="display:flex;flex-direction:column;gap:8px;padding:28px;border:1px solid #4a4a4a;border-radius:20px;color:#f3f1f6;min-width:0">
+<span style="font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#5fd1a8;font-weight:600">Email</span>
+<span style="font-size:17px;font-weight:500">Send us a note</span>
+<span style="font-size:14px;color:#c4c0cb;overflow-wrap:anywhere">digitalavenueofficialph@gmail.com</span>
+</a>
+</div>
+</div>
+</section>
+
+<footer style="background:var(--footer);padding:28px 24px;color:#b5b1bc;font-size:13px">
+<div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px">
+<span>© 2026 Digital Avenue PH</span>
+<span>Your Ideas. Our Digital Creativity.</span>
+</div>
+</footer>
+
+</div>
+
+</script>
+<script src="engine.js"></script>
+<script>
+
+class Component extends DCLogic {
+constructor(props) {
+super(props);
+this.state = { loading: true, showTop: false, theme: this.readTheme() };
+}
+readTheme() {
+let t = 'light';
+try { const v = window.localStorage.getItem('da-theme'); if (v === 'dark' || v === 'light') { t = v; } } catch (e) {}
+return t;
+}
+toggleTheme() {
+const next = this.state.theme === 'dark' ? 'light' : 'dark';
+try { window.localStorage.setItem('da-theme', next); } catch (e) {}
+this.setState({ theme: next });
+}
+componentDidMount() {
+this._finished = false;
+const finish = () => { if (!this._finished) { this._finished = true; this.setState({ loading: false }); } };
+if (document.readyState === 'complete') { setTimeout(finish, 700); } else { window.addEventListener('load', () => setTimeout(finish, 500)); }
+setTimeout(finish, 9000);
+this._onScroll = (e) => {
+const t = e && e.target;
+const y = (t && t.scrollTop) || window.scrollY || (document.documentElement && document.documentElement.scrollTop) || 0;
+const show = y > 400;
+if (show !== this.state.showTop) { this.setState({ showTop: show }); }
+};
+window.addEventListener('scroll', this._onScroll, true);
+}
+componentWillUnmount() {
+if (this._onScroll) { window.removeEventListener('scroll', this._onScroll, true); }
+}
+goTop() {
+try { window.scrollTo({ top: 0, behavior: 'smooth' }); } catch (e) { window.scrollTo(0, 0); }
+}
+renderVals() {
+return { loading: this.state.loading, showTop: this.state.showTop, goTop: () => this.goTop(), theme: this.state.theme, isDark: this.state.theme === 'dark', toggleTheme: () => this.toggleTheme() };
+}
+}
+
+DCMount(Component, document.getElementById('app'), document.getElementById('tpl').textContent);
+</script>
+</body>
+</html>
